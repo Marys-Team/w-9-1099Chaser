@@ -1,14 +1,14 @@
 === Vendor Onboarding W9-1099 Chaser by Mypowerly ===
 Contributors: mypowerly
-Tags: W9, 1099, affiliate, tax compliance, vendor management, onboarding, contractor, vendor, W-9 form, 1099 electronic filing, vendor onboarding, contractor compliance
+Tags: W9, 1099, affiliate, vendor management, contractor compliance
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.14
+Stable tag: 1.0.15
 License: GPLv2 or later
 License URI: <a href="https://www.gnu.org/licenses/gpl-2.0.html">https://www.gnu.org/licenses/gpl-2.0.html</a>
 
-Automate vendor onboarding - W-9 compliance & 1099 Electronic Filing (in minutes). Generate W-9 PDFs with eSignature. Connect to MyPowerly for advanced W-9/1099 workflows, automations, webhook integration and electronic filing.
+Collect W-9s from vendors, affiliates and contractors in WordPress, and connect to MyPowerly for 1099 e-filing with the IRS IRIS system.
 
 == Description ==
 
@@ -20,7 +20,7 @@ If your WordPress site pays affiliates, contractors, or vendors — you are lega
 
 **⚠️ One missing W-9 can trigger an IRS penalty of $310 per form. Intentional disregard carries penalties with no maximum cap.**
 
-W-9 1099 Chaser is the only WordPress-native plugin that automates the full compliance workflow — from the first W-9 request to the final IRS e-file — without a single data export or CSV upload.
+W-9 1099 Chaser is the only WordPress-native plugin that automates the full compliance workflow — from the first W-9 request to the final IRS e-file (electronic filing of IRS Forms 1099 to the IRIS system) — without a single data export or CSV upload.
 
 *This plugin is currently in beta. We're actively improving features and welcome your feedback as we enhance the platform.*
 
@@ -77,11 +77,12 @@ For WooCommerce stores, affiliate programs, and marketplaces that need to collec
 **Compliance Enforcement**
 
 * Real-time status dashboard — see who has signed, who is pending, who is overdue
-* Flag vendors who hit the $600 IRS reporting threshold without a W-9 on file
+* Flag vendors who hit the $2,000 IRS reporting threshold (2026 payments) without a W-9 on file
 * Freeze payments to non-compliant vendors before you pay them in error
 
 **Year-End Filing**
 
+* Year-end 1099 form filing with the IRS IRIS system
 * TIN Matching validates every tax ID before filing — eliminates the most common cause of IRS B-Notices and penalties
 * Optional 1099 e-filing at industry-low per-form pricing — no re-entry, no accountant required
 * Google Sheets sync — export your full vendor and W-9 status to your own Google Drive
@@ -99,7 +100,7 @@ For WooCommerce stores, affiliate programs, and marketplaces that need to collec
 * WooCommerce marketplace owners paying sellers or affiliates
 * WordPress sites using AffiliateWP, Dokan, WC Vendors, SliceWP, or YITH
 * Bookkeepers and CPAs managing compliance for multiple client sites
-* Any WordPress site paying independent contractors over $600/year
+* Any WordPress site paying independent contractors above the 1099 reporting threshold ($2,000 for 2026 payments)
 
 
 
@@ -160,12 +161,12 @@ Works With
 
 
 
-Why Not Just Hire an Accountant?
-An accountant charges ~$500 once a year and does nothing in between. They don't chase your vendors in August when they go quiet. They don't freeze a payment when a vendor crosses the $600 threshold without a W-9 on file. They don't send a WhatsApp reminder on a Tuesday morning.
+Built to Work Alongside Your Accountant or Tax Professional
+Your accountant or tax professional brings expertise in tax strategy, entity rules, and complex filings. They should not have to spend their time chasing missing W-9s in August or monitoring payouts to freeze a payment when a contractor crosses the $2,000 reporting threshold for 2026 payments.
 
-W-9 1099 Chaser does all of that automatically, year-round, without you touching anything.
+W-9 1099 Chaser handles that year-round follow-up automatically, so your tax professional receives clean, verified records before filing season.
 
-For accounting professionals who want to stay involved — they can be invited into the platform and manage multiple client sites under their own white-label portal. We don't replace accountants. We make them look good.
+Accounting professionals can be invited into the platform to manage multiple client sites under their own white-label portal. We don't replace accountants. We help them work more efficiently.
 
 
 
@@ -288,18 +289,28 @@ For more information:
 • Administrator-enabled and configurable
 • Widget content loads from MyPowerly.com or Clicflo.com
 
-🔹 MyPowerly Paid Features (Usage-Based – No Monthly Fee)
-• Automated W-9 requests via eCommerce and affiliate integrations
-• Multi-channel delivery: Email, SMS, WhatsApp, VoIP
-• Smart reminders and notifications
-• Secure eSignature and Multi-Factor Authentication (MFA)
-• Legally binding, timestamped audit trails
-• Compliance dashboard with signed/pending status tracking
-• W-9-ready PDFs on demand
-• TIN Matching to reduce errors and avoid penalties
-• Optional 1099 E-Filing add-on with industry-low pricing
-• File electronically with no data re-entry
-• Discount codes available for special pricing
+= Available Through Your MyPowerly Account =
+
+Once connected, the W-9 and payee data collected by this plugin can be used in your MyPowerly account to run additional services. Usage-based pricing applies, with no monthly subscription fee. Availability depends on your MyPowerly plan.
+
+* Automated W-9 requests via eCommerce and affiliate integrations
+* Multi-channel delivery: Email, SMS, WhatsApp, VoIP
+* Smart reminders, scheduling, and notifications
+* Compliance dashboard with signed/pending status tracking
+* Secure eSignature (integrated and stand-alone) with Multi-Factor Authentication (MFA)
+* Legally binding, timestamped audit trails
+* W-9-ready PDFs on demand
+* TIN Matching to reduce errors and avoid penalties
+* 1099 e-filing for federal (IRS) and state filings, via the IRS IRIS system, with no data re-entry (optional add-on with industry-low pricing)
+* Printing and mailing services
+* Vendor portal and client portal for document download
+* Vendor compliance workflow
+* Disbursement of payments to contractors, affiliates, and vendors
+* Payment gateway integrations and payment vaults for tokenization of sensitive information
+* Payment orchestration layer and payment links (including magic links)
+* Invoicing
+* Widget integration
+* Discount codes available for special pricing
 
 == Privacy ==
 
@@ -332,7 +343,7 @@ Consent rules:
 = No sensitive tax data stored in WordPress =
 
 • Plugin not intended to store completed W-9 form values, signatures, or completed W-9 PDFs in WordPress database.
-• W-9 form data processed in browaser to generate PDF. Data discarded when page closed/refreshed if flow not completed.
+• W-9 form data processed in browser to generate PDF. Data discarded when page closed/refreshed if flow not completed.
 • Plugin may cache blank W-9 PDF template (file bytes only) in WordPress transient. Cached template does not include user-entered form values.
 
 = Data transmission =
@@ -494,7 +505,7 @@ Third-party libraries, fonts, and assets bundled with this plugin may have their
 1. Upload the plugin folder to `/wp-content/plugins/` or install it via the WordPress Plugins screen.
 2. Activate the plugin through the "Plugins" menu in WordPress.
 3. In the WordPress admin menu, open **W9 - 1099 Chaser**.
-4. (Optional) Connect the plugin to your MyPowery / eSign account by following the on-screen steps.
+4. (Optional) Connect the plugin to your MyPowerly / eSign account by following the on-screen steps.
    * **NEW**: Connection now automatically configures secure webhooks for real-time sync
    * **NEW**: Uses the improved External Connect API for enhanced security
 5. Use the dashboard sync actions as needed (administrator-initiated).
@@ -593,7 +604,7 @@ The plugin includes comprehensive webhook testing tools:
 The plugin is not intended to store completed W-9 values, signatures, or completed W-9 PDFs in the WordPress database.
 
 = Is a MyPowerly account required? =
-Yes. The connector features require an external MyPowerly account (MyPowery / eSign).
+Yes. The connector features require an external MyPowerly account (MyPowerly / eSign).
 
 = Does the plugin work without internet access? =
 No. Connection and sync features require access to the external service.
@@ -696,6 +707,10 @@ Q14: What Google permissions does the plugin need?
 8. Final result
 
 == Changelog ==
+
+= 1.0.15 =
+* Updated plugin description, readme and FAQ: 2026 1099 reporting threshold ($2,000), IRS IRIS e-filing, and MyPowerly account features.
+* Fixed typos in readme.
 
 = 1.0.14 =
 * New release with updated plugin code and CI/CD workflow improvements.
