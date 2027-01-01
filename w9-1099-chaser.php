@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Vendor Onboarding W9-1099 Chaser by Mypowerly
  * Description: Collect W-9s from vendors, affiliates and contractors in WordPress, and connect to MyPowerly for 1099 e-filing with the IRS IRIS system.
- * Version: 1.0.15
+ * Version: 1.0.16
  * Author: 1099automation
  * Plugin URI: https://wordpress.org/plugins/w9-1099-chaser
  * Text Domain: w9-1099-chaser
@@ -10,7 +10,7 @@
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Requires at least: 5.8
- * Tested up to: 6.9
+ * Tested up to: 7.2
  * Requires PHP: 7.4
  * Tags: W9, 1099, affiliate, vendor management, contractor compliance
  */
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // phpcs:disable Generic.NamingConventions.UpperCaseConstantName.ConstantNotUpperCase
-define( 'w91099ch_VERSION', '1.0.15' );
+define( 'w91099ch_VERSION', '1.0.16' );
 define( 'w91099ch_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'w91099ch_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
 define( 'w91099ch_PLUGIN_FILE', __FILE__ );
