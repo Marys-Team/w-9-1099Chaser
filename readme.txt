@@ -2,9 +2,9 @@
 Contributors: mypowerly
 Tags: W9, 1099, affiliate, vendor management, contractor compliance
 Requires at least: 5.8
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.15
+Stable tag: 1.0.16
 License: GPLv2 or later
 License URI: <a href="https://www.gnu.org/licenses/gpl-2.0.html">https://www.gnu.org/licenses/gpl-2.0.html</a>
 
@@ -707,6 +707,9 @@ Q14: What Google permissions does the plugin need?
 8. Final result
 
 == Changelog ==
+
+= 1.0.16 =
+* Tested up to WordPress 7.2.
 
 = 1.0.15 =
 * Updated plugin description, readme and FAQ: 2026 1099 reporting threshold ($2,000), IRS IRIS e-filing, and MyPowerly account features.
